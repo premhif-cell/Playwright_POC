@@ -1,0 +1,32 @@
+{
+  "name": "demo_purposes",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:parallel": "playwright test -c playwright.parallel.config.js",
+    "test:sequential": "playwright test",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:workers3": "playwright test --workers=3",
+    "test:single": "playwright test tests/Phase4.spec.js",
+    "test:single:workers3": "playwright test tests/Phase4.spec.js --workers=3",
+    "test:chrome": "playwright test --project=chrome",
+    "test:edge": "playwright test --project=edge",
+    "test:grep-phase4": "playwright test --grep \"Phase 4\"",
+  
+  
+    "test:retry2": "playwright test --retries=2",
+    "test:ci": "playwright test --workers=3 --retries=2 --reporter=html",
+    "test:report": "playwright show-report"
+  },
+
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.5.0"
+  }
+}
